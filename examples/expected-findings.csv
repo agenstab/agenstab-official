@@ -1,0 +1,5 @@
+"ID","Finding","Field","Reference","Current","Reference records","Current records"
+"A101","Changed","Price (USD)","320000","335000","2","3"
+"B207","Missing from current","","","","3",""
+"C304","Duplicate ID","","","","4","4, 5"
+"E509","Only in current","","","","","6"
