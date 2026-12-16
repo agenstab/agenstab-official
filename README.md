@@ -16,6 +16,10 @@ Compare two listing exports and find the records that need attention. The sample
 
 The sample contains five distinct IDs. Four need review and one matches. To try a change of your own, follow the [walkthrough](examples/README.md).
 
+[Download the example files](https://github.com/agenstab/agenstab-official/releases) · [See what changed](CHANGELOG.md)
+
+If this saved you time, star this repository to find it again. [Tell us which browser task you would like to delegate next](https://agenstab.com/contact).
+
 ## Product status
 
 | Capability | What you can verify |
